@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Code de Conduite - Tennis Club des Loges</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="p-4 sm:p-8">
+    <div class="max-w-7xl mx-auto main-container shadow-2xl rounded-3xl overflow-hidden">
+        <div class="gradient-header text-white p-8 sm:p-12 text-center relative">
+            <div class="floating-ball"></div>
+            <div class="floating-ball"></div>
+            <div class="floating-ball"></div>
+            <div class="relative z-10">
+                <h1 class="text-4xl sm:text-6xl font-bold mb-4 animate-pulse">Code de Conduite</h1>
+                <p class="text-xl sm:text-2xl opacity-90 mb-6">Tennis Club des Loges</p>
+                <div class="text-4xl sm:text-5xl icon-bounce">
+                    <i class="fas fa-tennis-ball"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="p-6 sm:p-10 tennis-court-bg">
+            <div class="text-center mb-12">
+                <p class="text-2xl sm:text-3xl italic gradient-text font-semibold leading-relaxed">
+                    "Le tennis n'est pas seulement un sport, c'est un état d'esprit"
+                </p>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-blue-400 to-transparent mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="section-card rounded-2xl p-8 shadow-lg">
+                    <div class="gradient-sport text-white p-4 rounded-xl mb-6 text-center">
+                        <i class="fas fa-trophy text-3xl sm:text-4xl mb-2 icon-bounce"></i>
+                        <h2 class="text-xl sm:text-2xl font-bold">Esprit Sportif</h2>
+                    </div>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-orange-500 mr-3"></i>Respecter les règles</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-orange-500 mr-3"></i>Fair-play avant tout</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-orange-500 mr-3"></i>Éthique sportive</li>
+                    </ul>
+                </div>
+                <div class="section-card rounded-2xl p-8 shadow-lg">
+                    <div class="gradient-respect text-white p-4 rounded-xl mb-6 text-center">
+                        <i class="fas fa-handshake text-3xl sm:text-4xl mb-2 icon-bounce"></i>
+                        <h2 class="text-xl sm:text-2xl font-bold">Respect</h2>
+                    </div>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center"><i class="fas fa-heart text-blue-500 mr-3"></i>Zéro discrimination</li>
+                        <li class="flex items-center"><i class="fas fa-heart text-blue-500 mr-3"></i>Inclusivité</li>
+                        <li class="flex items-center"><i class="fas fa-heart text-blue-500 mr-3"></i>Bienveillance mutuelle</li>
+                    </ul>
+                </div>
+                <div class="section-card rounded-2xl p-8 shadow-lg">
+                    <div class="gradient-responsibility text-white p-4 rounded-xl mb-6 text-center">
+                        <i class="fas fa-globe-americas text-3xl sm:text-4xl mb-2 icon-bounce"></i>
+                        <h2 class="text-xl sm:text-2xl font-bold">Responsabilité</h2>
+                    </div>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center"><i class="fas fa-leaf text-gray-600 mr-3"></i>Environnement</li>
+                        <li class="flex items-center"><i class="fas fa-leaf text-gray-600 mr-3"></i>Infrastructures</li>
+                        <li class="flex items-center"><i class="fas fa-leaf text-gray-600 mr-3"></i>Image du club</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-card rounded-3xl p-8 mb-16 shadow-xl">
+                <div class="gradient-values text-white p-6 rounded-2xl mb-8 text-center">
+                    <h3 class="text-2xl sm:text-3xl font-bold flex items-center justify-center">
+                        <i class="fas fa-gem mr-4 text-3xl icon-bounce"></i> Nos Valeurs Clés
+                    </h3>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="value-card rounded-2xl p-6 shadow-lg border-l-4 border-orange-400 hover:shadow-xl">
+                        <button type="button" class="accordion-trigger flex items-center justify-between w-full text-left cursor-pointer hover:bg-gray-50 p-2 rounded-lg transition-all" data-accordion-id="integrite">
+                            <h4 class="text-xl font-bold flex items-center gradient-text">
+                                <i class="fas fa-shield-check mr-3 text-orange-500 text-2xl"></i> Intégrité
+                            </h4>
+                            <div class="flex items-center space-x-2">
+                                <span class="text-sm text-gray-500 font-medium">Cliquer pour développer</span>
+                                <i class="fas fa-chevron-down accordion-button text-xl bg-blue-100 p-2 rounded-full" id="integrite-btn"></i>
+                            </div>
+                        </button>
+                        <div class="expandable-content mt-4" id="integrite-content">
+                             <p class="text-gray-600 mb-3 font-medium">La pierre angulaire de notre engagement :</p>
+                            <ul class="text-gray-700 space-y-2">
+                                <li class="flex items-center"><i class="fas fa-star text-yellow-500 mr-2"></i>Agir avec honnêteté totale</li>
+                                <li class="flex items-center"><i class="fas fa-star text-yellow-500 mr-2"></i>Rejeter toute forme de tricherie</li>
+                                <li class="flex items-center"><i class="fas fa-star text-yellow-500 mr-2"></i>Être transparent dans ses actions</li>
+                                <li class="flex items-center"><i class="fas fa-star text-yellow-500 mr-2"></i>Respecter l'esprit des règles</li>
+                            </ul>
+                        </div>
+                    </div>
+                     <div class="value-card rounded-2xl p-6 shadow-lg border-l-4 border-blue-400 hover:shadow-xl">
+                        <button type="button" class="accordion-trigger flex items-center justify-between w-full text-left cursor-pointer hover:bg-gray-50 p-2 rounded-lg transition-all" data-accordion-id="respect-val">
+                            <h4 class="text-xl font-bold flex items-center gradient-text">
+                                <i class="fas fa-hands-helping mr-3 text-blue-500 text-2xl"></i> Respect
+                            </h4>
+                            <div class="flex items-center space-x-2">
+                                <span class="text-sm text-gray-500 font-medium">Cliquer pour développer</span>
+                                <i class="fas fa-chevron-down accordion-button text-xl bg-blue-100 p-2 rounded-full" id="respect-val-btn"></i>
+                            </div>
+                        </button>
+                        <div class="expandable-content mt-4" id="respect-val-content">
+                            <p class="text-gray-600 mb-3 font-medium">Guide nos interactions :</p>
+                            <ul class="text-gray-700 space-y-2">
+                                <li class="flex items-center"><i class="fas fa-heart text-blue-500 mr-2"></i>Valoriser la différence</li>
+                                <li class="flex items-center"><i class="fas fa-heart text-blue-500 mr-2"></i>Écouter et comprendre l'autre</li>
+                                <li class="flex items-center"><i class="fas fa-heart text-blue-500 mr-2"></i>Traiter chacun avec dignité</li>
+                                <li class="flex items-center"><i class="fas fa-heart text-blue-500 mr-2"></i>Promouvoir l'inclusion</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="value-card rounded-2xl p-6 shadow-lg border-l-4 border-yellow-400 hover:shadow-xl">
+                        <button type="button" class="accordion-trigger flex items-center justify-between w-full text-left cursor-pointer hover:bg-gray-50 p-2 rounded-lg transition-all" data-accordion-id="performance">
+                            <h4 class="text-xl font-bold flex items-center gradient-text">
+                                <i class="fas fa-rocket mr-3 text-yellow-500 text-2xl"></i> Performance
+                            </h4>
+                            <div class="flex items-center space-x-2">
+                                <span class="text-sm text-gray-500 font-medium">Cliquer pour développer</span>
+                                <i class="fas fa-chevron-down accordion-button text-xl bg-blue-100 p-2 rounded-full" id="performance-btn"></i>
+                            </div>
+                        </button>
+                        <div class="expandable-content mt-4" id="performance-content">
+                            <p class="text-gray-600 mb-3 font-medium">Au-delà du simple résultat :</p>
+                            <ul class="text-gray-700 space-y-2">
+                                <li class="flex items-center"><i class="fas fa-chart-line text-orange-500 mr-2"></i>Progresser techniquement</li>
+                                <li class="flex items-center"><i class="fas fa-chart-line text-orange-500 mr-2"></i>Développer sa résilience</li>
+                                <li class="flex items-center"><i class="fas fa-chart-line text-orange-500 mr-2"></i>Apprendre de ses erreurs</li>
+                                <li class="flex items-center"><i class="fas fa-chart-line text-orange-500 mr-2"></i>Rechercher l'excellence</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="value-card rounded-2xl p-6 shadow-lg border-l-4 border-gray-400 hover:shadow-xl">
+                        <button type="button" class="accordion-trigger flex items-center justify-between w-full text-left cursor-pointer hover:bg-gray-50 p-2 rounded-lg transition-all" data-accordion-id="plaisir">
+                            <h4 class="text-xl font-bold flex items-center gradient-text">
+                                <i class="fas fa-smile-beam mr-3 text-gray-500 text-2xl"></i> Plaisir
+                            </h4>
+                            <div class="flex items-center space-x-2">
+                                <span class="text-sm text-gray-500 font-medium">Cliquer pour développer</span>
+                                <i class="fas fa-chevron-down accordion-button text-xl bg-blue-100 p-2 rounded-full" id="plaisir-btn"></i>
+                            </div>
+                        </button>
+                        <div class="expandable-content mt-4" id="plaisir-content">
+                            <p class="text-gray-600 mb-3 font-medium">Moteur essentiel de notre pratique :</p>
+                            <ul class="text-gray-700 space-y-2">
+                                <li class="flex items-center"><i class="fas fa-laugh text-yellow-500 mr-2"></i>Jouer pour le bonheur</li>
+                                <li class="flex items-center"><i class="fas fa-laugh text-yellow-500 mr-2"></i>Partager des moments conviviaux</li>
+                                <li class="flex items-center"><i class="fas fa-laugh text-yellow-500 mr-2"></i>Garder l'esprit ludique</li>
+                                <li class="flex items-center"><i class="fas fa-laugh text-yellow-500 mr-2"></i>Cultiver la passion</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            
+
+            <div class="section-card rounded-3xl p-8 mb-16 shadow-xl">
+                <div class="gradient-sanctions text-white p-6 rounded-2xl mb-8 text-center">
+                    <h3 class="text-2xl sm:text-3xl font-bold flex items-center justify-center">
+                        <i class="fas fa-gavel mr-4 text-3xl icon-bounce"></i> Sanctions Graduées
+                    </h3>
+                </div>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-gradient-to-br from-yellow-400 to-orange-400 text-white rounded-2xl p-6 text-center transform hover:scale-105 transition-all shadow-lg">
+                        <i class="fas fa-exclamation-circle text-4xl mb-4"></i>
+                        <h4 class="text-xl font-bold mb-3">1. Avertissement</h4>
+                        <p class="text-sm opacity-90">Rappel des règles par un responsable</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-500 to-red-500 text-white rounded-2xl p-6 text-center transform hover:scale-105 transition-all shadow-lg">
+                    <i class="fas fa-pause-circle text-4xl mb-4"></i>
+                    <h4 class="text-xl font-bold mb-3">2. Suspension</h4>
+                    <p class="text-sm opacity-90">Exclusion temporaire d'activité/accès</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-red-600 to-red-800 text-white rounded-2xl p-6 text-center transform hover:scale-105 transition-all shadow-lg">
+                    <i class="fas fa-ban text-4xl mb-4"></i>
+                    <h4 class="text-xl font-bold mb-3">3. Exclusion définitive</h4>
+                    <p class="text-sm opacity-90">Selon la gravité des faits</p>
+                </div>
+            </div>
+        </div>
+
+            <div class="section-card rounded-3xl p-8 mb-16 shadow-xl">
+                <div class="gradient-report p-6 rounded-2xl mb-8 text-center">
+                    <h3 class="text-2xl sm:text-3xl font-bold text-gray-800 flex items-center justify-center">
+                        <i class="fas fa-flag mr-4 text-3xl icon-bounce text-blue-600"></i> Signalement d'Incident
+                    </h3>
+                </div>
+                <div class="text-center mb-8">
+                     <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        Vous avez été témoin ou victime d'un comportement contraire au Code ? 
+                        <br class="hidden sm:block">
+                        <strong>Utilisez le formulaire dédié.</strong> Les signalements peuvent être anonymes. 
+                        <br class="hidden sm:block">
+                        Deux référents traitent les dossiers en toute confidentialité.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                    <button id="open-report-btn" class="btn-primary text-white px-8 py-4 rounded-2xl text-lg font-semibold shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
+                        <span class="flex items-center justify-center">
+                            <i class="fas fa-file-alt mr-3"></i> Ouvrir le formulaire
+                        </span>
+                    </button>
+                    <button id="contact-referent-btn" class="btn-secondary px-8 py-4 rounded-2xl text-lg font-semibold shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
+                        <i class="fas fa-user-tie mr-3"></i> Contacter un référent
+                    </button>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <div class="inline-block">
+                    <button id="open-signature-modal-btn" class="btn-primary text-white px-16 py-6 rounded-full text-xl font-bold shadow-2xl hover:shadow-3xl transition-all transform hover:scale-110 pulse-animation glow-effect">
+                        <span class="flex items-center justify-center">
+                            <i class="fas fa-pen-fancy mr-4 text-2xl"></i> Je m'engage
+                        </span>
+                    </button>
+                </div>
+                <p class="text-sm text-gray-600 mt-6 italic">Cliquez pour signer électroniquement votre engagement</p>
+                <div class="w-32 h-1 bg-gradient-to-r from-transparent via-blue-400 to-transparent mx-auto mt-4"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="signatureModal" class="modal">
+        <div class="modal-content">
+            <div class="gradient-header text-white p-6 rounded-xl mb-6 text-center relative overflow-hidden">
+                <div class="floating-ball" style="width: 30px; height: 30px; top: 10%; left: 80%;"></div>
+                <i class="fas fa-pen-fancy text-4xl mb-3"></i>
+                <h2 class="text-3xl font-bold">Engagement Personnel</h2>
+            </div>
+            <div class="bg-gradient-to-r from-blue-50 to-purple-50 p-6 rounded-xl mb-6">
+                <p class="text-gray-700 text-center text-lg leading-relaxed">
+                    En signant ci-dessous, je m'engage à respecter le <strong>Code de Conduite</strong> 
+                    du Tennis Club des Loges et à incarner ses valeurs dans ma pratique sportive.
+                </p>
+            </div>
+            <div class="mb-6">
+                <label class="block text-gray-700 font-bold mb-3 text-lg">
+                    <i class="fas fa-user mr-2 text-blue-500"></i>Votre nom et prénom :
+                </label>
+                <input type="text" id="signerName" class="w-full p-4 border-2 border-gray-200 rounded-xl focus:border-blue-500 focus:outline-none text-lg transition-all" placeholder="Saisissez votre nom complet">
+            </div>
+            <div class="mb-8">
+                <label class="block text-gray-700 font-bold mb-3 text-lg">
+                    <i class="fas fa-signature mr-2 text-purple-500"></i>Votre signature :
+                </label>
+                <canvas id="signatureCanvas" class="signature-canvas w-full h-40 bg-gray-50" width="600" height="180"></canvas>
+                <div class="mt-3 flex gap-3">
+                    <button id="clear-signature-btn" class="text-sm bg-gray-200 hover:bg-gray-300 px-4 py-2 rounded-lg transition-all">
+                        <i class="fas fa-eraser mr-2"></i>Effacer
+                    </button>
+                    <span class="text-sm text-gray-600 flex items-center">
+                        <i class="fas fa-info-circle mr-2"></i>Signez avec votre souris ou votre doigt
+                    </span>
+                </div>
+            </div>
+            <div class="flex gap-4 justify-center">
+                <button id="save-engagement-btn" class="btn-primary text-white px-8 py-4 rounded-xl text-lg font-semibold shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
+                    <span><i class="fas fa-save mr-2"></i>Confirmer mon engagement</span>
+                </button>
+                <button data-close-modal-id="signature" class="close-modal-btn bg-gray-300 hover:bg-gray-400 text-gray-700 px-8 py-4 rounded-xl text-lg font-semibold transition-all">
+                    <i class="fas fa-times mr-2"></i>Annuler
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
